@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<title>searching for peers...</title>
+<defs>
+  <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+    <path fill="#38605f" d="M0 0h3v3H0z"/>
+  </pattern>
+  <pattern id="blocks" width="12" height="16" patternUnits="userSpaceOnUse">
+    <path fill="#193c68" d="M0 0h10v16H0z"/>
+  </pattern>
+  <clipPath id="track"><rect x="404" y="176" width="240" height="16"/></clipPath>
+  <style>
+    @keyframes seek{from{transform:translateX(-132px)}to{transform:translateX(192px)}}
+    @media (prefers-reduced-motion:no-preference){#cursor{animation:seek 5s steps(27,end) infinite}}
+  </style>
+</defs>
+<rect width="1000" height="340" fill="#102627"/>
+<g fill="url(#dots)" transform="translate(45 2)">
+  <!-- North America and the Arctic -->
+  <path d="M45 85L68 57 121 49 151 58 175 48 196 57 219 42 255 54 238 70 211 76 202 93 225 100 241 79 269 90 281 109 252 108 258 119 232 129 219 145 224 161 215 157 208 143 187 147 196 163 210 169 221 165 219 176 238 184 224 190 197 177 181 174 160 148 150 151 135 124 145 98 125 80 103 72 75 86 78 74Z M170 38L199 22 230 32 207 42Z M236 27L265 22 290 49 271 66 253 43Z M284 26L357 15 382 30 351 58 327 64 307 87 296 52Z"/>
+  <!-- South America -->
+  <path d="M231 185L256 178 284 189 293 205 328 215 322 238 303 246 299 263 274 276 259 309 269 320 250 313 247 291 256 248 236 236 218 209Z"/>
+  <!-- Eurasia -->
+  <path d="M393 126L403 107 424 108 438 89 456 85 446 72 475 43 498 51 487 66 512 53 537 58 560 46 588 51 608 35 640 31 661 46 696 41 720 55 749 41 783 52 824 50 863 68 834 79 804 72 785 104 775 92 785 78 758 81 754 107 737 122 725 115 735 135 723 154 697 163 706 187 695 193 676 167 662 181 673 202 655 180 644 157 622 165 600 204 581 168 557 160 536 180 514 151 492 134 466 129 454 116 436 127 425 115Z M399 100L405 76 416 92Z M373 68L388 63 393 72 378 76Z M766 111L760 134 747 143 755 122Z"/>
+  <!-- Africa and Oceania -->
+  <path d="M398 135L445 129 488 148 512 177 538 177 517 205 520 226 504 246 481 283 461 287 447 250 448 234 433 202 406 205 376 183 379 157Z M533 229L531 255 519 262 520 242Z M723 206L745 202 761 216 786 211 796 233 762 227Z M702 207L686 221 678 206 697 191Z M655 204L677 222 715 230 671 228Z M718 252L749 238 761 247 774 233 797 268 784 294 769 292 754 274 716 283Z M835 281L842 294 819 311Z"/>
+</g>
+<g shape-rendering="crispEdges">
+  <rect x="333" y="115" width="342" height="120" fill="#060e10" opacity=".65"/>
+  <path fill="#080909" d="M328 110h342v120H328z"/>
+  <path fill="#dedfd9" d="M328 110h340v118H328z"/>
+  <path fill="#757774" d="M330 112h338v116H330z"/>
+  <path fill="#c0c1bc" d="M330 112h336v114H330z"/>
+  <path fill="#142e52" d="M334 116h328v19H334z"/>
+  <path fill="#c0c1bc" stroke="#151815" d="M643 119h15v13h-15z"/>
+  <path stroke="#101110" stroke-width="2" d="M647 122l7 7m0-7-7 7"/>
+  <!-- pair of CRTs -->
+  <g stroke="#242725" stroke-width="2" fill="#dcded9">
+    <path d="M350 154h30v24h-30zM354 179h22v4h-22z"/>
+    <path fill="#20454a" d="M354 158h22v14h-22z"/>
+    <path d="M364 169h30v24h-30zM368 194h22v4h-22z"/>
+    <path fill="#15252b" d="M368 173h22v14h-22z"/>
+  </g>
+  <path fill="#f5f5eb" d="M402 174h244v20H402z"/>
+  <path fill="#666861" d="M402 174h244v2H404v18h-2z"/>
+  <path fill="#b9bab6" d="M404 176h240v16H404z"/>
+  <g clip-path="url(#track)"><rect id="cursor" x="468" y="176" width="60" height="16" fill="url(#blocks)"/></g>
+  <path stroke="#858681" d="M336 205H660"/>
+  <path stroke="#eaeae6" d="M336 206H660"/>
+</g>
+<g font-family="Consolas,monospace" fill="#161817">
+  <text x="341" y="130" font-size="13" font-weight="bold" fill="white">Erzi911</text>
+  <text x="402" y="165" font-size="18">searching for peers...</text>
+  <text x="342" y="221" font-size="12">0 connected</text>
+  <text x="655" y="221" text-anchor="end" font-size="12">0 B/s</text>
+</g>
+</svg>
